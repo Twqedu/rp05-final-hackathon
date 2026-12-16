@@ -27,4 +27,4 @@ How to add a change:
 4. Run `pytest` and make sure every test passes.
 5. Open a pull request, fill in the template, and link the issue with `Closes #<number>`.
 
-Team: Mohammad Alruwaili
+Team: Mohammad Alruwaili, Yahya Alsalem, Hadi Al Ghazwi, Hashim Al Saif
